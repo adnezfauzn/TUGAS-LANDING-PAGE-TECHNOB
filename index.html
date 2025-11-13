@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE THURSINA COFFEE - Rasa Terbaik di Kota</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* CSS Internal untuk tampilan "mewah" */
+        :root {
+            --dark-brown: #3e2723; /* Warna gelap dasar */
+            --cream: #efebe9;      /* Warna teks & latar terang */
+            --gold-accent: #ffb74d; /* Warna aksen emas/karamel */
+        }
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--dark-brown); /* Background gelap */
+            color: var(--cream); /* Teks terang */
+            line-height: 1.6;
+            text-align: center;
+        }
+
+        /* HEADER & NAVIGATION */
+        header {
+            padding: 20px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            position: sticky;
+            top: 0;
+            background-color: var(--dark-brown);
+            z-index: 100;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+            color: var(--gold-accent); /* Logo/Nama berwarna emas */
+            letter-spacing: 3px;
+        }
+
+        /* HERO SECTION (Bagian Utama) */
+        .hero {
+            padding: 100px 20px;
+            background: url('https://picsum.photos/1200/600') no-repeat center center/cover; /* Placeholder gambar kopi */
+            height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            text-shadow: 0 0 10px rgba(0, 0, 0, 0.8);
+        }
+        .hero h2 {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+        .hero p {
+            font-size: 20px;
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        /* BUTTON Aksi */
+        .cta-button {
+            display: inline-block;
+            padding: 12px 30px;
+            margin-top: 20px;
+            background-color: var(--gold-accent);
+            color: var(--dark-brown); /* Teks gelap di tombol terang */
+            text-decoration: none;
+            font-weight: 700;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        .cta-button:hover {
+            background-color: #ffd180;
+        }
+
+        /* MENU HIGHLIGHT */
+        .menu-highlight {
+            padding: 60px 20px;
+            background-color: #4e342e; /* Warna cokelat sedikit lebih muda */
+        }
+        .menu-highlight h3 {
+            font-size: 36px;
+            margin-bottom: 40px;
+            color: var(--cream);
+        }
+        .menu-item {
+            display: inline-block;
+            width: 30%;
+            margin: 0 1.5%;
+            vertical-align: top;
+        }
+        .menu-item h4 {
+            color: var(--gold-accent);
+            font-size: 22px;
+            margin-top: 10px;
+        }
+
+        /* FOOTER (Alamat & Kontak) */
+        footer {
+            padding: 30px 20px;
+            background-color: #211513;
+            font-size: 14px;
+        }
+        footer p {
+            margin: 5px 0;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>THE LUX COFFEE</h1>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>Rasa Kopi Premium, Suasana Eksklusif</h2>
+            <p>Temukan aroma dan citarasa terbaik di setiap tegukan. Kopi pilihan dari seluruh nusantara.</p>
+            <a href="#menu" class="cta-button">Lihat Menu Unggulan</a>
+        </section>
+
+        <section class="menu-highlight" id="menu">
+            <h3>Pilihan Kami Yang Paling Diminati</h3>
+            
+            <div class="menu-item">
+                <img src="https://picsum.photos/300/200?random=1" alt="Espresso" style="width:100%; height:auto; border-radius: 5px;">
+                <h4>Espresso Gold</h4>
+                <p>Ekstrak biji kopi terbaik dengan crema tebal yang sempurna.</p>
+            </div>
+
+            <div class="menu-item">
+                <img src="https://picsum.photos/300/200?random=2" alt="Latte" style="width:100%; height:auto; border-radius: 5px;">
+                <h4>Caramel Latte Royale</h4>
+                <p>Paduan lembut susu, espresso, dan karamel murni yang manis.</p>
+            </div>
+
+            <div class="menu-item">
+                <img src="https://picsum.photos/300/200?random=3" alt="Mocktail" style="width:100%; height:auto; border-radius: 5px;">
+                <h4>Signature Mocktail</h4>
+                <p>Minuman non-kopi segar untuk menemani suasana santai Anda.</p>
+            </div>
+        </section>
+
+        <section style="padding: 40px 20px; background-color: var(--dark-brown);">
+            <h2>Kunjungi Kami Hari Ini</h2>
+            <p style="margin-bottom: 30px;">Kami buka setiap hari, siap menyajikan kopi terbaik untuk Anda.</p>
+            <a href="tel:0812345678" class="cta-button">Hubungi Sekarang</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>Lokasi: Jalan Teknologi No. 12, Kota Jakarta</p>
+        <p>Jam Buka: 09:00 - 22:00 WIB | &copy; 2025 THE LUX COFFEE</p>
+    </footer        
+
+</body>
+</html> 
